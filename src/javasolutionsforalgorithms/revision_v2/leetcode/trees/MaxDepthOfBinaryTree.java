@@ -1,5 +1,21 @@
 package javasolutionsforalgorithms.revision_v2.leetcode.trees;
 
+/**
+ * Maximum depth means the number of nodes along the longest path from the root node down to the farthest leaf node
+ *               3
+ *             /  \
+ *            9    20
+ *                /  \
+ *               15   7
+ * There are 2 possible paths:
+ * 3->9 = depth 2
+ * 3->20->15 = depth 3
+ * 3->20->7 = depth 3
+ *
+ * Depth = 1 + Math.max(depth(left), depth(right))
+ *
+ * Base case is 0 because a node without any children has nothing.
+ */
 public class MaxDepthOfBinaryTree {
     static class TreeNode {
         int val;

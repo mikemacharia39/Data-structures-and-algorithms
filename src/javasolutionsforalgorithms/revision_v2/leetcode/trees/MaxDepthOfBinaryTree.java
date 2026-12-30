@@ -15,6 +15,13 @@ package javasolutionsforalgorithms.revision_v2.leetcode.trees;
  * Depth = 1 + Math.max(depth(left), depth(right))
  *
  * Base case is 0 because a node without any children has nothing.
+ *
+ * TIME COMPLEXITY:
+ * Why O(N): Because our algorithm visits every node exactly once
+ *
+ * SPACE COMPLEXITY:
+ * 0(H): This is where the recursion call stack comes into the picture.
+ * Every recursive call occupies a stack frame containing the local variable and execution state.
  */
 public class MaxDepthOfBinaryTree {
     static class TreeNode {
